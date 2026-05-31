@@ -72,7 +72,5 @@ A solução implementa uma arquitetura completa de **microsserviços containeriz
 1. **Clone o repositório**
 
 ```bash
-git clone [URL_DO_SEU_REPOSITORIO]
+git clone https://github.com/PauloTheLord/loja-veloz
 cd loja-veloz
-
-ACESSO YOUTUBE : Acesso video Youtube: 
